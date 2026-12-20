@@ -27,7 +27,7 @@ jobs:
           operations-per-run: 500
 
       - name: 🗑️ Delete Runs
-        uses: Mattraks/delete-workflow-runs@v2.1.0
+        uses: Mattraks/delete-workflow-runs@v2.1.1
         with:
           token: ${{ github.token }}
           repository: ${{ github.repository }}
